@@ -9,6 +9,6 @@ variable "tags" {
     type = map(string)
     default = {
         aws-apn-id = "pc:biytoe4tqjehdsa25lc534ba2"
-        environment = "dev"
+        environment = "prod"
     }
 }
